@@ -1,3 +1,14 @@
+---
+title: FACELOCK
+emoji: 🔒
+colorFrom: indigo
+colorTo: purple
+sdk: gradio
+sdk_version: 5.49.1
+app_file: app.py
+pinned: false
+---
+
 # FACELOCK
 
 Private character-image studio — development scaffold.
@@ -19,7 +30,7 @@ python app.py
 ```
 
 ## Hugging Face Spaces
-Create a Gradio Space and upload `app.py` and `requirements.txt`. Check current hardware, quotas and privacy terms before deployment. Do not upload private face references to a public repository or public Space.
+This repository is configured for a Gradio Space. Create a Space with the Gradio SDK and upload these files, or connect the repository through a supported deployment workflow. Check current account eligibility and hardware pricing before deployment. Do not upload private face references to a public repository or public Space.
 
 ## Engineering gates before generation
 1. Select a generation model and verify the licences of both code and model weights.
